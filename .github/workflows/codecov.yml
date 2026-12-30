@@ -57,7 +57,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to Codecov (needs CODECOV_TOKEN to actually land)
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           files: coverage/lcov.info
           fail_ci_if_error: false # advisory — never block on the uploader
